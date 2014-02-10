@@ -12,6 +12,10 @@
 
 
 ## Equipo 1.1
+
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo11_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra11)
+
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
 | Abalo Fernández             | Miriam                 |                |

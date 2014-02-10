@@ -1,14 +1,14 @@
 # Equipos de trabajo - Curso 2013-14
 * [Equipo 1.1](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-11)
-* Equipo 1.2
-* Equipo 2.1
-* Equipo 2.2
-* Equipo 3.1
-* Equipo 3.2
-* Equipo 4.1
-* Equipo 4.2
-* Equipo 5.1
-* Equipo 5.2
+* [Equipo 1.2](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-12)
+* [Equipo 2.1](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-21)
+* [Equipo 2.2](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-22)
+* [Equipo 3.1](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-31)
+* [Equipo 3.2](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-32)
+* [Equipo 4.1](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-41)
+* [Equipo 4.2](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-42)
+* [Equipo 5.1](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-51)
+* [Equipo 5.2](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2013-2014#wiki-equipo-52)
 
 
 ## Equipo 1.1

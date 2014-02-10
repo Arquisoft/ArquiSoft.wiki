@@ -28,6 +28,9 @@
 
 ## Equipo 1.2
 
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo12_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra12)
+
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
 | Álvarez	Rendal        | Jose Enrique           |     |
@@ -38,6 +41,9 @@
 | Pato	Tellada               | Alejandro | |
 
 ## Equipo 2.1
+
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo21_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra21)
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
@@ -50,6 +56,9 @@
 
 ## Equipo 2.2
 
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo22_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra22)
+
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
 | Delgado	Fernandez     | Javier | |
@@ -59,6 +68,9 @@
 | Zapico	Ferreiro      | Diego | |
 
 ## Equipo 3.1
+
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo31_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra31)
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
@@ -71,6 +83,9 @@
 
 ## Equipo 3.2
 
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo32_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra32)
+
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
 | Bravo	Mediavilla            | Pablo
@@ -81,6 +96,9 @@
 | Vigil-Escalera	Caicoya | Fernando | |
 
 ## Equipo 4.1
+
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo41_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra41)
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
@@ -94,6 +112,9 @@
 
 ## Equipo 4.2
 
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo42_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra42)
+
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
 | Benito	Suarez        | Jose Antonio | |
@@ -105,6 +126,9 @@
 
 ## Equipo 5.1
 
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo51_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra51)
+
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
 | Calvo	García                | Gabriel                | |
@@ -115,6 +139,9 @@
 | Suárez	Alonso        | Ángela | | 
 
 ## Equipo 5.2
+
+[Equipo](https://github.com/orgs/Arquisoft/teams/equipo52_1314)
+[Trabajo](https://github.com/Arquisoft/ObservaTerra52)
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|

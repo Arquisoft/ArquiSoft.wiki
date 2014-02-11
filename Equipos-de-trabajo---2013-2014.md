@@ -122,7 +122,7 @@
 | González	Polán         | Sergio                 | [sergpolan](https://github.com/sergpolan)        |
 | Martínez	Gómez         | Héctor                 | [thexor](https://github.com/thexor)
 | Reyes	Fajardo               | Edinson Darío          | [edinsonreyes](https://github.com/edinsonreyes)    |
-| Zapico	Martinez      | Ivan                   | [masterzn](https://github.com/) |
+| Zapico	Martinez      | Ivan                   | [masterzn](https://github.com/masterzn) |
 
 ## Equipo 5.1
 

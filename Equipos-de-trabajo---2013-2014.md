@@ -102,12 +102,12 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Alonso	Montes        | Jorge | |
-| Carrizo	Fernández     | Alberto Roque | |
+| Alonso	Montes        | Jorge |  [danteinferno](https://github.com/danteinferno) |
+| Carrizo	Fernández     | Alberto Roque | [roquec](https://github.com/roquec) |
 | Gómez	Fanjul                | Pelayo     | |
-| Jiménez	Jiménez       | Sergio | |
-| Miguel	Narganes      | Carlos | |
-| Tella	González              | Daniel | |
+| Jiménez	Jiménez       | Sergio | [seryusjj](https://github.com/seryusjj) |
+| Miguel	Narganes      | Carlos | [carlosmiguelnarganes](https://github.com/carlosmiguelnarganes) |
+| Tella	González              | Daniel | [datego](https://github.com/datego) |
 
 
 ## Equipo 4.2
@@ -117,12 +117,12 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Benito	Suarez        | Jose Antonio | |
-| Díaz	Sandoval              | Diego | |
-| González	Polán         | Sergio | |
-| Martínez	Gómez         | Héctor | [thexor](https://github.com/thexor)
-| Reyes	Fajardo               | Edinson Darío | |
-| Zapico	Martinez      | Ivan | |
+| Benito	Suarez        | Jose Antonio           | [debenito](https://github.com/debenito)       |
+| Díaz	Sandoval              | Diego                  | [diisandoval](https://github.com/diisandoval)     |
+| González	Polán         | Sergio                 | [sergpolan](https://github.com/sergpolan)        |
+| Martínez	Gómez         | Héctor                 | [thexor](https://github.com/thexor)
+| Reyes	Fajardo               | Edinson Darío          | [edinsonreyes](https://github.com/edinsonreyes)    |
+| Zapico	Martinez      | Ivan                   | [masterzn](https://github.com/) |
 
 ## Equipo 5.1
 

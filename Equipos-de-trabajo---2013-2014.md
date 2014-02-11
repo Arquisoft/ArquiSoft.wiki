@@ -120,7 +120,7 @@
 | Benito	Suarez        | Jose Antonio | |
 | Díaz	Sandoval              | Diego | |
 | González	Polán         | Sergio | |
-| Martínez	Gómez         | Héctor | (thexor)[https://github.com/thexor]
+| Martínez	Gómez         | Héctor | [thexor](https://github.com/thexor)
 | Reyes	Fajardo               | Edinson Darío | |
 | Zapico	Martinez      | Ivan | |
 

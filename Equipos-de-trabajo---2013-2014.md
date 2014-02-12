@@ -131,12 +131,12 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Calvo	García                | Gabriel                | |
-| Fernández	Rodríguez     | Pablo | |
-| Lebredo	Acebal        | Daniel | |
-| Rodríguez	Sánchez       | Fernando José | |
-| Sánchez	Díaz          | Lucía | |
-| Suárez	Alonso        | Ángela | | 
+| Calvo	García                | Gabriel                | https://github.com/gabrielcguo |
+| Fernández	Rodríguez     | Pablo |                  |
+| Lebredo	Acebal        | Daniel | https://github.com/danilebredo |
+| Rodríguez	Sánchez       | Fernando José | https://github.com/fernandoj92 |
+| Sánchez	Díaz          | Lucía | https://github.com/luciasd |
+| Suárez	Alonso        | Ángela | https://github.com/angelasuarez | 
 
 ## Equipo 5.2
 
@@ -146,11 +146,11 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
 | Camacho	Suarez        | Javier | |
-| Iglesias	García        | Adrián | |
-| Mera	López                 | Daniel | |
-| Romero	Martín        | Pablo Manuel | |
-| Ruiz	Villameà              | Marcos | |
-| Sariego	Fernández     | David | |
+| Iglesias	García        | Adrián | https://github.com/adrianig24 |
+| Mera	López                 | Daniel | https://github.com/danielmera |
+| Romero	Martín        | Pablo Manuel | https://github.com/promer |
+| Ruiz	Villameà              | Marcos | https://github.com/marcosrv87|
+| Sariego	Fernández     | David | https://github.com/davidsfdez |
 
 
 

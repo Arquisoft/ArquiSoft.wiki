@@ -17,14 +17,14 @@
 [Trabajo](https://github.com/Arquisoft/ObservaTerra11)
 
 | Apellidos                   | Nombre                 | Usuario Github |
-|-----------------------------|------------------------|----------------|
-| Abalo Fernández             | Miriam                 |                |
-| Antolin	Gonzalez Cueva | Julio Cesar de         |                |
-| Barriales	Argüelles      | Carlos                 |                |
-| Elkhodiri	Llorente       | Daniel Omar            |                |
-| Jiménez	Franco         | Marta                  |                |
-| Navarro	Cabrero        | Miguel                 |                |
-| Rojo	Roldan                 | Luis Alberto           |                |
+|------------------------------|------------------------|----------------|
+| Abalo Fernández              | Miriam                 | https://github.com/miriamlynx       |
+| Antolin	Gonzalez Cueva | Julio Cesar de         | https://github.com/julio-cesar        |
+| Barriales	Argüelles      | Carlos                 | https://github.com/cbarriales       |
+| Elkhodiri	Llorente       | Daniel Omar            | https://github.com/daniel-uo225221  |
+| Jiménez	Franco         | Marta                  | https://github.com/martajf               |
+| Navarro	Cabrero        | Miguel                 | https://github.com/navarromiguel               |
+| Rojo	Roldan                 | Luis Alberto           | https://github.com/luisrojo               |
 
 ## Equipo 1.2
 
@@ -33,12 +33,12 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Álvarez	Rendal        | Jose Enrique           |     |
-| Astorga	Coto          | Ignacio         | |
-| Casas	Toscano               | Manuel | |
-| Garcia	Fernandez     | Pablo | |
-| Marcos	Madera        | Borja | |
-| Pato	Tellada               | Alejandro | |
+| Álvarez	Rendal        | Jose Enrique           | https://github.com/joserendal    |
+| Astorga	Coto          | Ignacio                | https://github.com/ignacioastorga |
+| Casas	Toscano               | Manuel                 | https://github.com/manuelcasas |
+| Garcia	Fernandez     | Pablo                  | https://github.com/pablo-casia |
+| Marcos	Madera        | Borja                  | |
+| Pato	Tellada               | Alejandro              | https://github.com/a-pato |
 
 ## Equipo 2.1
 

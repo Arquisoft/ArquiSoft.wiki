@@ -50,7 +50,7 @@
 | Cuevas	Menéndez      | Rubén                  | |
 | Díaz	Puertas               | Paula                  | https://github.com/paupa |
 | Fernández	Álvarez       | Noé                    | https://github.com/noeFernandez |
-| Grana	Fernández             | José                   | |
+| Grana	Fernández             | José                   | https://github.com/josegranafdez |
 | Modroño	Alvarez       | Ivan                   | |
 | Palacio	Cuenca        | Javier                 | https://github.com/jav1palace |
 

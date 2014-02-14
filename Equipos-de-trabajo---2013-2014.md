@@ -47,12 +47,12 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Cuevas	Menéndez      | Rubén | |
-| Díaz	Puertas               | Paula | |
-| Fernández	Álvarez       | Noé   | |
-| Grana	Fernández             | José  | |
-| Modroño	Alvarez       | Ivan  | |
-| Palacio	Cuenca        | Javier | |
+| Cuevas	Menéndez      | Rubén                  | |
+| Díaz	Puertas               | Paula                  | https://github.com/paupa |
+| Fernández	Álvarez       | Noé                    | https://github.com/noeFernandez |
+| Grana	Fernández             | José                   | |
+| Modroño	Alvarez       | Ivan                   | |
+| Palacio	Cuenca        | Javier                 | https://github.com/jav1palace |
 
 ## Equipo 2.2
 
@@ -61,11 +61,11 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Delgado	Fernandez     | Javier | |
-| Estrada	Ballesteros   | Raúl | |
-| Leyva	Vallina               | María | | 
-| Martínez	Menéndez      | Luis | |
-| Zapico	Ferreiro      | Diego | |
+| Delgado	Fernandez     | Javier                 |  https://github.com/javierdelgadofernande |
+| Estrada	Ballesteros   | Raúl                   |  https://github.com/raulestrada |
+| Leyva	Vallina               | María                  | https://github.com/marialeyva | 
+| Martínez	Menéndez      | Luis                   | https://github.com/luismartinez15 |
+| Zapico	Ferreiro      | Diego                  | |
 
 ## Equipo 3.1
 

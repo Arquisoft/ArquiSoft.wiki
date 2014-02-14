@@ -61,7 +61,7 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Delgado	Fernandez     | Javier                 |  https://github.com/javierdelgadofernande |
+| Delgado	Fernandez     | Javier                 |  https://github.com/javierdelgadofernandez |
 | Estrada	Ballesteros   | Raúl                   |  https://github.com/raulestrada |
 | Leyva	Vallina               | María                  | https://github.com/marialeyva | 
 | Martínez	Menéndez      | Luis                   | https://github.com/luismartinez15 |

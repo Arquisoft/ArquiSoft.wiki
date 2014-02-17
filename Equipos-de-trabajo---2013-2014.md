@@ -79,7 +79,7 @@
 | Negri                       | Natalia  | https://github.com/natalianegri| 
 | Prieto	Álvarez-Rúa   | Lara | https://github.com/larapriar|
 | Rodríguez	Gijón         | Sergio | https://github.com/tehAnswer |
-| Sánchez	Ferreiro      | Andrea | |
+| Sánchez	Ferreiro      | Andrea | https://github.com/AndreaSanchezF |
 
 ## Equipo 3.2
 

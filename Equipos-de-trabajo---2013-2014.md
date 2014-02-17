@@ -65,7 +65,7 @@
 | Estrada	Ballesteros   | Raúl                   |  https://github.com/raulestrada |
 | Leyva	Vallina               | María                  | https://github.com/marialeyva | 
 | Martínez	Menéndez      | Luis                   | https://github.com/luismartinez15 |
-| Zapico	Ferreiro      | Diego                  | |
+| Zapico	Ferreiro      | Diego                  | https://github.com/zapiko |
 
 ## Equipo 3.1
 
@@ -74,11 +74,11 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Alonso	Menendez      | Gonzalo                | |
-| Fernández	Pérez         | Víctor | |
-| Negri                       | Natalia  | | 
-| Prieto	Álvarez-Rúa   | Lara | |
-| Rodríguez	Gijón         | Sergio | |
+| Alonso	Menendez      | Gonzalo                | https://github.com/gonzalo-alonso-github |
+| Fernández	Pérez         | Víctor | https://github.com/fernanvic1|
+| Negri                       | Natalia  | https://github.com/natalianegri| 
+| Prieto	Álvarez-Rúa   | Lara | https://github.com/larapriar|
+| Rodríguez	Gijón         | Sergio | https://github.com/tehAnswer |
 | Sánchez	Ferreiro      | Andrea | |
 
 ## Equipo 3.2
@@ -88,12 +88,12 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Bravo	Mediavilla            | Pablo
+| Bravo	Mediavilla            | Pablo | https://github.com/pablobravo |
 | Gallego	Garcia        | Maria | |
-| Panizo	Romano | Alvaro | |
-| Rodríguez	García | Luis Ángel | |
-| Rodríguez	Parrondo | Paula | |
-| Vigil-Escalera	Caicoya | Fernando | |
+| Panizo	Romano | Alvaro | https://github.com/alvaropanizo |
+| Rodríguez	García | Luis Ángel | https://github.com/luisrodrigar|
+| Rodríguez	Parrondo | Paula | https://github.com/paularodriguez|
+| Vigil-Escalera	Caicoya | Fernando | https://github.com/fernandovigil |
 
 ## Equipo 4.1
 

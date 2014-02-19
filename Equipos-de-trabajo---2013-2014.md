@@ -132,11 +132,11 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
 | Calvo	García                | Gabriel                | https://github.com/gabrielcguo |
-| Fernández	Rodríguez     | Pablo |                  |
-| Lebredo	Acebal        | Daniel | https://github.com/danilebredo |
-| Rodríguez	Sánchez       | Fernando José | https://github.com/fernandoj92 |
-| Sánchez	Díaz          | Lucía | https://github.com/luciasd |
-| Suárez	Alonso        | Ángela | https://github.com/angelasuarez | 
+| Fernández	Rodríguez     | Pablo                  | https://github.com/pablofernandezrodriguez |
+| Lebredo	Acebal        | Daniel                 | https://github.com/danilebredo |
+| Rodríguez	Sánchez       | Fernando José          | https://github.com/fernandoj92 |
+| Sánchez	Díaz          | Lucía                  | https://github.com/luciasd |
+| Suárez	Alonso        | Ángela                 | https://github.com/angelasuarez | 
 
 ## Equipo 5.2
 

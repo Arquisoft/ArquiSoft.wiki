@@ -51,7 +51,7 @@
 | Díaz	Puertas               | Paula                  | https://github.com/paupa |
 | Fernández	Álvarez       | Noé                    | https://github.com/noeFernandez |
 | Grana	Fernández             | José                   | https://github.com/josegranafdez |
-| Modroño	Alvarez       | Ivan                   | |
+| Modroño	Alvarez       | Ivan                   | https://github.com/ivanmalvarez |
 | Palacio	Cuenca        | Javier                 | https://github.com/jav1palace |
 
 ## Equipo 2.2

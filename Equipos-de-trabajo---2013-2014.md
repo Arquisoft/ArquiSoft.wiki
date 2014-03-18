@@ -145,7 +145,7 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |-----------------------------|------------------------|----------------|
-| Camacho	Suarez        | Javier | |
+| Camacho	Suarez        | Javier | https://github.com/JCasus     |
 | Iglesias	García        | Adrián | https://github.com/adrianig24 |
 | Mera	López                 | Daniel | https://github.com/danielmera |
 | Romero	Martín        | Pablo Manuel | https://github.com/promer |

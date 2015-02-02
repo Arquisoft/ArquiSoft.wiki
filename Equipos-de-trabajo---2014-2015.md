@@ -14,8 +14,6 @@
 * [Equipo i2a](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#wiki-equipo-i2a)
 * [Equipo i2b](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#wiki-equipo-i2b)
 
-
-
 ## Equipo 1a
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1a_1415)
@@ -23,6 +21,8 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
+
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 1b
 
@@ -32,6 +32,8 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
 
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+
 ## Equipo 2a
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
@@ -39,6 +41,8 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
+
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 2b
 
@@ -48,6 +52,8 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
 
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+
 ## Equipo 3a
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
@@ -55,6 +61,8 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
+
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 3b
 
@@ -64,13 +72,19 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
 
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+
 ## Equipo 4a
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_4a)
 
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
+
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 4b
 
@@ -80,6 +94,8 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
 
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+
 ## Equipo 5a
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
@@ -87,6 +103,8 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
+
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 5b
 
@@ -96,6 +114,8 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
 
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+
 ## Equipo i1a
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
@@ -103,6 +123,9 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
+
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+
 
 ## Equipo i1b
 
@@ -112,6 +135,8 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
 
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+
 ## Equipo i2a
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
@@ -119,6 +144,8 @@
 
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
+
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo i2b
 
@@ -128,4 +155,4 @@
 | Apellidos                   | Nombre                 | Usuario Github |
 |------------------------------|------------------------|----------------|
 
-[Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
+Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

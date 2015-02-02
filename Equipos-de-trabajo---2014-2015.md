@@ -19,8 +19,17 @@
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1a_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_1a)
 
-| Apellidos                   | Nombre                 | Usuario Github |
-|------------------------------|------------------------|----------------|
+| Apellidos                   | Nombre                 | Grupo | Equipo | Usuario Github |
+|------------------------------|------------------------|----------------|---|---|
+|Álamo|Rancaño|Isabel del|53518110P|UO231413|1|1a||
+|Cueto|Lopez de Bustamante|Sergio|53678402J|UO227806|1|1a||
+|Ene|-|Stefanita Robert|X8292943V|UO231727|1|1a||
+|Garcia|Toriello|Alejandro|71897099L|UO196717|1|1a||
+|Gil|Gala|Francisco Javier|53648527S|UO230948|1|1a||
+|Jaular|Orgueira|Diego|71670407S|UO198975|1|1a||
+|Rodríguez|Vázquez|Ignacio|71728721R|UO231201|1|1a||
+|Velasco|Fernandez|Andres|76963787Z|UO212321|1|1a||
+
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 

@@ -19,9 +19,9 @@
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1a_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_1a)
 
-| Apellido1 | Apellido2        | Nombre                 | Grupo | Equipo | Usuario Github |
-|-----------|------------------|------------------------|-------|--------|----------------|
-|Álamo|Rancaño|Isabel del|53518110P|UO231413|https://github.com/alumnoArquisoft|
+| Apellido1 | Apellido2        | Nombre     | DNI | Id   | Grupo | Equipo | Usuario Github |
+|-----------|------------------|------------|-----|------|-------|--------|----------------|
+|Álamo|Rancaño|Isabel del|53518110P|UO231413|1|1a|https://github.com/alumnoArquisoft|
 |Cueto|Lopez de Bustamante|Sergio|53678402J|UO227806|1|1a| https://github.com/xxx |
 |Ene|-|Stefanita Robert|X8292943V|UO231727|1|1a| https://github.com/xxx |
 |Garcia|Toriello|Alejandro|71897099L|UO196717|1|1a| https://github.com/xxx |

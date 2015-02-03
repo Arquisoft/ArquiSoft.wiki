@@ -19,16 +19,16 @@
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1a_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_1a)
 
-| Apellido1 | Apellido2        | Nombre     | DNI | Id   | Grupo | Equipo | Usuario Github |
-|-----------|------------------|------------|-----|------|-------|--------|----------------|
-|Álamo|Rancaño|Isabel del|53518110P|UO231413|1|1a|https://github.com/alumnoArquisoft|
-|Cueto|Lopez de Bustamante|Sergio|53678402J|UO227806|1|1a| https://github.com/xxx |
-|Ene|-|Stefanita Robert|X8292943V|UO231727|1|1a| https://github.com/xxx |
-|Garcia|Toriello|Alejandro|71897099L|UO196717|1|1a| https://github.com/xxx |
-|Gil|Gala|Francisco Javier|53648527S|UO230948|1|1a| https://github.com/xxx |
-|Jaular|Orgueira|Diego|71670407S|UO198975|1|1a| https://github.com/xxx |
-|Rodríguez|Vázquez|Ignacio|71728721R|UO231201|1|1a| https://github.com/xxx |
-|Velasco|Fernandez|Andres|76963787Z|UO212321|1|1a| https://github.com/xxx |
+| Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |
+|-----------|------------------|------------------------|-----|----|----------------|
+|Álamo|Rancaño|Isabel del|53518110P|UO231413|https://github.com/xxx |
+|Cueto|Lopez de Bustamante|Sergio|53678402J|UO227806|https://github.com/xxx |
+|Ene|-|Stefanita Robert|X8292943V|UO231727|https://github.com/xxx |
+|Garcia|Toriello|Alejandro|71897099L|UO196717|https://github.com/xxx |
+|Gil|Gala|Francisco Javier|53648527S|UO230948|https://github.com/xxx |
+|Jaular|Orgueira|Diego|71670407S|UO198975|https://github.com/xxx |
+|Rodríguez|Vázquez|Ignacio|71728721R|UO231201|https://github.com/xxx |
+|Velasco|Fernandez|Andres|76963787Z|UO212321|https://github.com/xxx |
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

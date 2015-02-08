@@ -16,6 +16,8 @@
 
 ## Equipo 1a
 
+Jueves, 9-11h
+
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1a_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_1a)
 
@@ -29,11 +31,14 @@
 |Jaular|Orgueira|Diego|71670407S|UO198975|[xxx](https://github.com/xxx)
 |Rodríguez|Vázquez|Ignacio|71728721R|UO231201|[xxx](https://github.com/xxx)
 |Velasco|Fernandez|Andres|76963787Z|UO212321|[xxx](https://github.com/xxx)
+|Ramos|Martínez|Jenifer|71678319S|UO229825|[xxx](https://github.com/xxx)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 1b
+
+Jueves, 9-11h
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_1b)
@@ -54,6 +59,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 ## Equipo 2a
 
+Viernes, 9-11h
+
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_2a)
 
@@ -73,6 +80,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 ## Equipo 2b
 
+Viernes, 9-11h
+
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_2b)
 
@@ -84,12 +93,13 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 |García|García|Marcos|71897849X|UO233064|[xxx](https://github.com/xxx)|
 |Modroño|Alvarez|Ivan|71657082F|UO174348|[xxx](https://github.com/xxx)|
 |Ordóñez|González|Carlos|53520672V|UO231477|[xxx](https://github.com/xxx)|
-|Ramos|Martínez|Jenifer|71678319S|UO229825|[xxx](https://github.com/xxx)|
 |Valdés|Cuervo|Amable José|71678063N|UO232486|[xxx](https://github.com/xxx)|
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 3a
+
+Miércoles, 9-11h
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_3a)
@@ -111,6 +121,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 ## Equipo 3b
 
+Miércoles, 9-11h
+
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_3b)
 
@@ -129,6 +141,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 4a
+
+Miércoles, 12-14h
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_4a)
@@ -151,6 +165,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 ## Equipo 4b
 
+Miércoles, 12-14h
+
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_4b)
 
@@ -170,6 +186,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 ## Equipo 5a
 
+Martes, 9-11h
+
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_5a)
 
@@ -178,17 +196,20 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 |Camacho|Suarez|Javier|71673450E|UO212249|[xxx](https://github.com/xxx)|
 |Delgado|Rivero|Fernando Gabriel|71787015J|UO180428|[xxx](https://github.com/xxx)|
 |Fernández|Rodríguez|Pablo|71673238V|UO218251|[xxx](https://github.com/xxx)|
-|Lopez|Gonzalez|Sergio|71674879W|UO205114|[xxx](https://github.com/xxx)|
 |Rey|Santiago|Alejandro|71678717E|UO233234|[xxx](https://github.com/xxx)|
 |Rico|Pachón|Noelia|71731590H|UO230790|[xxx](https://github.com/xxx)|
 |Ruiz|Serrano|Javier|71671954K|UO216760|[xxx](https://github.com/xxx)|
 |Sáez|Álvarez|Aitor|32894667K|UO227702|[xxx](https://github.com/xxx)|
 |Vigil-Escalera|Caicoya|Fernando|71646608K|UO196625|[xxx](https://github.com/xxx)|
+|Ye|-|Changqu|X8613861Q|UO232770|[xxx](https://github.com/xxx)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo 5b
+
+
+Martes, 9-11h
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_5b)
@@ -203,12 +224,14 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 |Rodriguez|Valdes|Pablo|53553890T|UO190909|[xxx](https://github.com/xxx)|
 |Ruiz|Villameà|Marcos|53517577G|UO196582|[xxx](https://github.com/xxx)|
 |Solar|Fernández|Cristóbal|71656797K|UO220253|[xxx](https://github.com/xxx)|
-|Ye|-|Changqu|X8613861Q|UO232770|[xxx](https://github.com/xxx)|
+|Lopez|Gonzalez|Sergio|71674879W|UO205114|[xxx](https://github.com/xxx)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo i1a
+
+Jueves, 12-14h
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_i1a)
@@ -227,6 +250,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 ## Equipo i1b
 
+Jueves, 12-14h
+
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_i1b)
 
@@ -244,6 +269,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 ## Equipo i2a
 
+Lunes, 9-11h
+
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_i2a)
 
@@ -258,6 +285,8 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
 ## Equipo i2b
+
+Lunes, 9-11h
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_i2b)

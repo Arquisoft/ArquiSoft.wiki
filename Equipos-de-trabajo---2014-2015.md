@@ -67,7 +67,7 @@ Viernes, 9-11h
 |-----------|------------------|------------------------|-------|--------|----------------|
 |Alves|De Araujo|Ruan Henrique|71809971S|UO246819|[xxx](https://github.com/xxx)|
 |Baragaño|González|Samanta|53783962A|UO231533|[xxx](https://github.com/xxx)|
-|Díaz|García|Jaime|71904178Z|UO230132|[xxx](https://github.com/xxx)|
+|Fraile|Muñiz|Ivana|71681287Q|UO216746|[xxx](https://github.com/xxx)|
 |García|Álvarez|Ángela|71665885R|UO217608|[xxx](https://github.com/xxx)|
 |González|Fernández|Cristian|71730037Y|UO231602|[xxx](https://github.com/xxx)|
 |Montero|Hernandez|Jose Antonio|53557999S|UO179746|[xxx](https://github.com/xxx)|
@@ -88,7 +88,7 @@ Viernes, 9-11h
 |-----------|------------------|------------------------|-------|--------|----------------|
 |Arenal|Pereira|Adrián|53508175D|UO231544|[xxx](https://github.com/xxx)|
 |Cabañeros|Blanco|José Antonio|71474017E|UO234549|[xxx](https://github.com/xxx)|
-|Fraile|Muñiz|Ivana|71681287Q|UO216746|[xxx](https://github.com/xxx)|
+|Díaz|García|Jaime|71904178Z|UO230132|[xxx](https://github.com/xxx)|
 |García|García|Marcos|71897849X|UO233064|[xxx](https://github.com/xxx)|
 |Modroño|Alvarez|Ivan|71657082F|UO174348|[xxx](https://github.com/xxx)|
 |Ordóñez|González|Carlos|53520672V|UO231477|[xxx](https://github.com/xxx)|

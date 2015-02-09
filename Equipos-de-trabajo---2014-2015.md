@@ -270,7 +270,7 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 Lunes, 9-11h
 
-[Team](https://github.com/orgs/Arquisoft/teams/trivial2a)
+[Team](https://github.com/orgs/Arquisoft/teams/trivial_i2a)
 [Repository](https://github.com/Arquisoft/Trivial_i2a)
 
 | Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |

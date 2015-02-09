@@ -267,32 +267,19 @@ Jueves, 12-14h
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
-## Equipo i2a
+## Equipo i2
 
 Lunes, 9-11h
 
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
-[Repositorio](https://github.com/Arquisoft/Trivial_i2a)
+[Repositorio](https://github.com/Arquisoft/Trivial_i2)
 
 | Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
 |Álvarez|Piñeiro|Constantino|53781447H|UO232469|[xxx](https://github.com/xxx)|
-|Cuevas|Menéndez|Rubén|32890626M|UO225432|[xxx](https://github.com/xxx)|
+|Cuevas|Menéndez|Rubén|32890626M|UO225432|[xxx](https://github.com/rubcuevas)|
 |González|Tuero|María del Rosario|71727079S|UO232036|[xxx](https://github.com/xxx)|
 |Martínez|Rebordinos|Jesús Santiago|71780271P|UO232718|[xxx](https://github.com/xxx)|
-
-
-Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
-
-## Equipo i2b
-
-Lunes, 9-11h
-
-[Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
-[Repositorio](https://github.com/Arquisoft/Trivial_i2b)
-
-| Apellido1 | Apellido2        | Nombre                 | Grupo | Equipo | Usuario Github |
-|-----------|------------------|------------------------|-------|--------|----------------|
 |Suárez|Cuesta|Adán|53511134R|UO230540|[xxx](https://github.com/xxx)|
 |Fernández|Álvarez|David|71776139Q|UO229973|[xxx](https://github.com/xxx)|
 |Herrero|Iglesias|Cristóbal|71903294G|UO230501|[xxx](https://github.com/xxx)|

@@ -277,11 +277,11 @@ Lunes, 9-11h
 |-----------|------------------|------------------------|-------|--------|----------------|
 |Álvarez|Piñeiro|Constantino|53781447H|UO232469|[xxx](https://github.com/xxx)|
 |Cuevas|Menéndez|Rubén|32890626M|UO225432|[rubcuevas](https://github.com/rubcuevas)|
-|González|Tuero|María del Rosario|71727079S|UO232036|[xxx](https://github.com/xxx)|
+|González|Tuero|María del Rosario|71727079S|UO232036|[charotuero](https://github.com/charotuero)|
 |Martínez|Rebordinos|Jesús Santiago|71780271P|UO232718|[jesusrebor](https://github.com/jesusrebor)|
 |Suárez|Cuesta|Adán|53511134R|UO230540|[xxx](https://github.com/xxx)|
 |Fernández|Álvarez|David|71776139Q|UO229973|[davidfa94](https://github.com/davidfa94)|
-|Herrero|Iglesias|Cristóbal|71903294G|UO230501|[xxx](https://github.com/xxx)|
-|Pérez|López|Diego|15485949A|UO230154|[xxx](https://github.com/xxx)|
+|Herrero|Iglesias|Cristóbal|71903294G|UO230501|[CristobalHerrero](https://github.com/CristobalHerrero)|
+|Pérez|López|Diego|15485949A|UO230154|[diego-uo](https://github.com/diego-uo)|
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

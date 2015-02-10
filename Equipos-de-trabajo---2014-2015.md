@@ -219,7 +219,7 @@ Martes, 9-11h
 |Costa|Suarez|Carla|71678401M|UO204628|[carlacs](https://github.com/carlacs)|
 |Gutiérrez|Inés|Adela|15508155Z|UO227742|[AdelaGutierrez](https://github.com/AdelaGutierrez)|
 |Mera|Lopez|Daniel|34884278V|UO219674|[danielmeralopez](https://github.com/danielmeralopez)|
-|Rico|Gonzalez|Alejandro|71669033K|UO172763|[Alejandro](https://github.com/Alejandro)|
+|Rico|Gonzalez|Alejandro|71669033K|UO172763|[jandroRG](https://github.com/jandroRG)|
 |Rodriguez|Valdes|Pablo|53553890T|UO190909|[Valdes86](https://github.com/Valdes86)|
 |Ruiz|Villameà|Marcos|53517577G|UO196582|[MarcosRV87](https://github.com/MarcosRV87)|
 |Solar|Fernández|Cristóbal|71656797K|UO220253|[Cristto](https://github.com/Cristto)|

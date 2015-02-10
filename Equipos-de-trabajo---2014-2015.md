@@ -190,17 +190,17 @@ Martes, 9-11h
 [Equipo](https://github.com/orgs/Arquisoft/teams/equipo1b_1415)
 [Repositorio](https://github.com/Arquisoft/Trivial_5a)
 
-| Apellido1 | Apellido2        | Nombre                 | Grupo | Equipo | Usuario Github |
+| Apellido1 | Apellido2        | Nombre                 | Grupo | Equipo | Uivsuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Camacho|Suarez|Javier|71673450E|UO212249|[xxx](https://github.com/xxx)|
 |Delgado|Rivero|Fernando Gabriel|71787015J|UO180428|[Ikzer](https://github.com/Ikzer)|
+|Fernández|Herrero|Alejandro|32890700X|UO231537|[xxx](https://github.com/xxx)|
 |Fernández|Rodríguez|Pablo|71673238V|UO218251|[PabloFernandezRodriguez](https://github.com/PabloFernandezRodriguez)|
 |Rey|Santiago|Alejandro|71678717E|UO233234|[AlexRey](https://github.com/AlexRey)|
 |Rico|Pachón|Noelia|71731590H|UO230790|[noeliarico](https://github.com/noeliarico)|
-|Ruiz|Serrano|Javier|71671954K|UO216760|[xxx](https://github.com/xxx)|
-|Sáez|Álvarez|Aitor|32894667K|UO227702|[xxx](https://github.com/xxx)|
-|Vigil-Escalera|Caicoya|Fernando|71646608K|UO196625|[xxx](https://github.com/xxx)|
-|Ye|-|Changqu|X8613861Q|UO232770|[xxx](https://github.com/xxx)|
+|Ruiz|Serrano|Javier|71671954K|UO216760|[javierruix](https://github.com/javierruix)|
+|Sáez|Álvarez|Aitor|32894667K|UO227702|[aitorSaezAlvarez](https://github.com/aitorSaezAlvarez)|
+|Vigil-Escalera|Caicoya|Fernando|71646608K|UO196625|[FernandoVigil](https://github.com/FernandoVigil)|
+|Ye|-|Changqu|X8613861Q|UO232770|[changqu](https://github.com/changqu)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
@@ -215,8 +215,8 @@ Martes, 9-11h
 
 | Apellido1 | Apellido2        | Nombre                 | Grupo | Equipo | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
+|Camacho|Suarez|Javier|71673450E|UO212249|[xxx](https://github.com/xxx)|
 |Costa|Suarez|Carla|71678401M|UO204628|[xxx](https://github.com/xxx)|
-|Fernández|Herrero|Alejandro|32890700X|UO231537|[xxx](https://github.com/xxx)|
 |Gutiérrez|Inés|Adela|15508155Z|UO227742|[xxx](https://github.com/xxx)|
 |Mera|Lopez|Daniel|34884278V|UO219674|[xxx](https://github.com/xxx)|
 |Rico|Gonzalez|Alejandro|71669033K|UO172763|[xxx](https://github.com/xxx)|

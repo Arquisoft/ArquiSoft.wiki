@@ -193,9 +193,9 @@ Martes, 9-11h
 | Apellido1 | Apellido2        | Nombre                 | Grupo | Equipo | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
 |Camacho|Suarez|Javier|71673450E|UO212249|[xxx](https://github.com/xxx)|
-|Delgado|Rivero|Fernando Gabriel|71787015J|UO180428|[xxx](https://github.com/xxx)|
-|Fernández|Rodríguez|Pablo|71673238V|UO218251|[xxx](https://github.com/xxx)|
-|Rey|Santiago|Alejandro|71678717E|UO233234|[xxx](https://github.com/xxx)|
+|Delgado|Rivero|Fernando Gabriel|71787015J|UO180428|[Ikzer](https://github.com/Ikzer)|
+|Fernández|Rodríguez|Pablo|71673238V|UO218251|[PabloFernandezRodriguez](https://github.com/PabloFernandezRodriguez)|
+|Rey|Santiago|Alejandro|71678717E|UO233234|[AlexRey](https://github.com/AlexRey)|
 |Rico|Pachón|Noelia|71731590H|UO230790|[xxx](https://github.com/xxx)|
 |Ruiz|Serrano|Javier|71671954K|UO216760|[xxx](https://github.com/xxx)|
 |Sáez|Álvarez|Aitor|32894667K|UO227702|[xxx](https://github.com/xxx)|

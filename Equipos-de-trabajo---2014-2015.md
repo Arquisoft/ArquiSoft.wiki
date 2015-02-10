@@ -215,15 +215,15 @@ Martes, 9-11h
 
 | Apellido1 | Apellido2        | Nombre                 | Grupo | Equipo | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Camacho|Suarez|Javier|71673450E|UO212249|[xxx](https://github.com/xxx)|
-|Costa|Suarez|Carla|71678401M|UO204628|[xxx](https://github.com/xxx)|
-|Gutiérrez|Inés|Adela|15508155Z|UO227742|[xxx](https://github.com/xxx)|
-|Mera|Lopez|Daniel|34884278V|UO219674|[xxx](https://github.com/xxx)|
-|Rico|Gonzalez|Alejandro|71669033K|UO172763|[xxx](https://github.com/xxx)|
-|Rodriguez|Valdes|Pablo|53553890T|UO190909|[xxx](https://github.com/xxx)|
-|Ruiz|Villameà|Marcos|53517577G|UO196582|[xxx](https://github.com/xxx)|
-|Solar|Fernández|Cristóbal|71656797K|UO220253|[xxx](https://github.com/xxx)|
-|Lopez|Gonzalez|Sergio|71674879W|UO205114|[xxx](https://github.com/xxx)|
+|Camacho|Suarez|Javier|71673450E|UO212249|[jcasus](https://github.com/jcasus)|
+|Costa|Suarez|Carla|71678401M|UO204628|[carlacs](https://github.com/carlacs)|
+|Gutiérrez|Inés|Adela|15508155Z|UO227742|[AdelaGutierrez](https://github.com/AdelaGutierrez)|
+|Mera|Lopez|Daniel|34884278V|UO219674|[danielmeralopez](https://github.com/danielmeralopez)|
+|Rico|Gonzalez|Alejandro|71669033K|UO172763|[Alejandro](https://github.com/Alejandro)|
+|Rodriguez|Valdes|Pablo|53553890T|UO190909|[Valdes86](https://github.com/Valdes86)|
+|Ruiz|Villameà|Marcos|53517577G|UO196582|[MarcosRV87](https://github.com/MarcosRV87)|
+|Solar|Fernández|Cristóbal|71656797K|UO220253|[Cristto](https://github.com/Cristto)|
+|Lopez|Gonzalez|Sergio|71674879W|UO205114|[serlogo](https://github.com/serlogo)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

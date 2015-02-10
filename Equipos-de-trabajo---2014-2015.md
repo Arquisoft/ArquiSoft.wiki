@@ -193,7 +193,7 @@ Martes, 9-11h
 | Apellido1 | Apellido2        | Nombre                 | Grupo | Equipo | Uivsuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
 |Delgado|Rivero|Fernando Gabriel|71787015J|UO180428|[Ikzer](https://github.com/Ikzer)|
-|Fernández|Herrero|Alejandro|32890700X|UO231537|[xxx](https://github.com/xxx)|
+|Fernández|Herrero|Alejandro|32890700X|UO231537|[H3rrero](https://github.com/H3rrero)|
 |Fernández|Rodríguez|Pablo|71673238V|UO218251|[PabloFernandezRodriguez](https://github.com/PabloFernandezRodriguez)|
 |Rey|Santiago|Alejandro|71678717E|UO233234|[AlexRey](https://github.com/AlexRey)|
 |Rico|Pachón|Noelia|71731590H|UO230790|[noeliarico](https://github.com/noeliarico)|

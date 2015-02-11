@@ -106,15 +106,14 @@ Miércoles, 9-11h
 | Apellido1 | Apellido2        | Nombre                 | DNI| Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
 |Abdel-Fattah|Martínez|Marcos|71682197Y|UO230956|[xxx](https://github.com/xxx)|
-|Bravo|Mediavilla|Pablo|71731929N|UO223531|[xxx](https://github.com/xxx)|
-|García|Fernández|José Manuel|9449976N|UO231490|[xxx](https://github.com/xxx)|
-|Gómez|Fanjul|Pelayo|53510463C|UO221205|[xxx](https://github.com/xxx)|
-|Iglesias|García|Javier|32892311B|UO232562|[xxx](https://github.com/xxx)|
-|Llaneza|Aller|Iñigo|53556854C|UO206367|[xxx](https://github.com/xxx)|
-|Navia|Santos|Cristian Javier|32892096A|UO229778|[xxx](https://github.com/xxx)|
-|Peñalver|San Cristobal|Carmen|71732386D|UO229705|[xxx](https://github.com/xxx)|
-|Villar|Iglesias|Liliana|71731526T|UO232510|[xxx](https://github.com/xxx)|
-
+|Bravo|Mediavilla|Pablo|71731929N|UO223531|[pablobravo](https://github.com/pablobravo)|
+|Gómez|Fanjul|Pelayo|53510463C|UO221205|[pelayiiin](https://github.com/pelayiiin)|
+|Iglesias|García|Javier|32892311B|UO232562|[uo232562](https://github.com/uo232562)|
+|Llaneza|Aller|Iñigo|53556854C|UO206367|[llanezaaller](https://github.com/llanezaaller)|
+|Peñalver|San Cristobal|Carmen|71732386D|UO229705|[carmenpsc](https://github.com/carmenpsc)|
+|Villar|Iglesias|Liliana|71731526T|UO232510|[lilianavillar](https://github.com/lilianavillar)|
+|Herrador|Colino|Raúl|71475675R|UO234551|[raul-hc](https://github.com/raul-hc)|
+|Panizo|Romano|Alvaro|71674407J|UO227748|[alvaropanizo](https://github.com/alvaropanizo)|
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
@@ -130,11 +129,11 @@ Miércoles, 9-11h
 |Alcalá|Pérez|Joel|71726901K|UO226321|[xxx](https://github.com/xxx)|
 |Fernandez|Moran|Raul|71668734K|UO180365|[xxx](https://github.com/xxx)|
 |García|García|Daniel|71737498S|UO231763|[xxx](https://github.com/xxx)|
-|Herrador|Colino|Raúl|71475675R|UO234551|[xxx](https://github.com/xxx)|
 |Llana|Pérez|Sergio|32891035T|UO229817|[xxx](https://github.com/xxx)|
 |López|Soto|Jairo|71775486F|UO218230|[xxx](https://github.com/xxx)|
-|Panizo|Romano|Alvaro|71674407J|UO227748|[xxx](https://github.com/xxx)|
 |Tudela|Cueto|Cecilia|53509210D|UO229678|[xxx](https://github.com/xxx)|
+|Navia|Santos|Cristian Javier|32892096A|UO229778|[xxx](https://github.com/xxx)|
+|García|Fernández|José Manuel|9449976N|UO231490|[xxx](https://github.com/xxx)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

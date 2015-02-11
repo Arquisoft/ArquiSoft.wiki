@@ -149,14 +149,14 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 | Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Fernández|Fuentes|Miguel|53776945R|UO223936|[xxx](https://github.com/xxx)|
+|Fernández|Fuentes|Miguel|53776945R|UO223936|[Migferf](https://github.com/Migferf)|
 |Marqués|Rivera|Santiago|53520795W|UO225086|[zzpetaz](https://github.com/zzpetaz)|
 |Montes|Rubio|Cristina|71776004L|UO226259|[crismonrub](https://github.com/crismonrub)|
-|Rodriguez|Bobes|Angel|71680843D|UO214459|[xxx](https://github.com/xxx)|
+|Rodriguez|Bobes|Angel|71680843D|UO214459|[uo214459](https://github.com/uo214459)|
 |Romero|Martín|Pablo Manuel|53554023H|UO221220|[xxx](https://github.com/xxx)|
 |Sanchez|Diaz|Lucia|71900054F|UO205169|[luciasd](https://github.com/luciasd)|
 |Sierra|Miranda|Jorge|53677420C|UO226566|[jorgesm](https://github.com/jorgesm)|
-|Sariego|Fernández|David|71659513T|UO223935|[xxx](https://github.com/xxx)|
+|Sariego|Fernández|David|71659513T|UO223935|[DavidSFdez](https://github.com/DavidSFdez)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
@@ -170,14 +170,14 @@ Miércoles, 12-14h
 
 | Apellido1 | Apellido2        | Nombre                 | DNI   | Id     | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Fernandez|Celorio|Sergio|71776182J|UO204378|[xxx](https://github.com/xxx)|
-|Garcia|Muñiz|Joaquin|71674612B|UO205060|[xxx](https://github.com/xxx)|
-|Menéndez|Piera|Pedro|71682150M|UO227805|[xxx](https://github.com/xxx)|
+|Fernandez|Celorio|Sergio|71776182J|UO204378|[sergius02](https://github.com/sergius02)|
+|Garcia|Muñiz|Joaquin|71674612B|UO205060|[joaquingm](https://github.com/joaquingm)|
+|Menéndez|Piera|Pedro|71682150M|UO227805|[pedromenendez93](https://github.com/pedromenendez93)|
 |Negri|-|Natalia|X4171219P|UO224445|[xxx](https://github.com/xxx)|
-|Rodríguez|Pérez|Sergio|71665958M|UO219496|[xxx](https://github.com/xxx)|
-|Sampedro|Gimeno|Andres|9414839L|UO15601|[xxx](https://github.com/xxx)|
-|Suárez|Alonso|Ángela|53520184N|UO224348|[xxx](https://github.com/xxx)|
-|Alperi|Meana|Carlos|53557218Q|UO240679|[xxx](https://github.com/xxx)|
+|Rodríguez|Pérez|Sergio|71665958M|UO219496|[sergiorodriguez7](https://github.com/sergiorodriguez7)|
+|Sampedro|Gimeno|Andres|9414839L|UO15601|[asgnmmo](https://github.com/asgnmmo)|
+|Suárez|Alonso|Ángela|53520184N|UO224348|[angelasuarez](https://github.com/angelasuarez)|
+|Alperi|Meana|Carlos|53557218Q|UO240679|[alperi89](https://github.com/alperi89)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

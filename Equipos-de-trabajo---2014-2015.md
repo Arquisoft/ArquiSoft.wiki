@@ -282,5 +282,6 @@ Lunes, 9-11h
 |Fernández|Álvarez|David|71776139Q|UO229973|[davidfa94](https://github.com/davidfa94)|
 |Herrero|Iglesias|Cristóbal|71903294G|UO230501|[CristobalHerrero](https://github.com/CristobalHerrero)|
 |Pérez|López|Diego|15485949A|UO230154|[diego-uo](https://github.com/diego-uo)|
+|García|Martínez|Elías|71667454Y|UO167077|[ilaia85](https://github.com/ilaia85)|
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

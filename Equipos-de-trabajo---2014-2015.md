@@ -126,14 +126,14 @@ Miércoles, 9-11h
 
 | Apellido1 | Apellido2        | Nombre                 | DNI   | Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Alcalá|Pérez|Joel|71726901K|UO226321|[xxx](https://github.com/xxx)|
-|Fernandez|Moran|Raul|71668734K|UO180365|[xxx](https://github.com/xxx)|
-|García|García|Daniel|71737498S|UO231763|[xxx](https://github.com/xxx)|
-|Llana|Pérez|Sergio|32891035T|UO229817|[xxx](https://github.com/xxx)|
-|López|Soto|Jairo|71775486F|UO218230|[xxx](https://github.com/xxx)|
-|Tudela|Cueto|Cecilia|53509210D|UO229678|[xxx](https://github.com/xxx)|
-|Navia|Santos|Cristian Javier|32892096A|UO229778|[xxx](https://github.com/xxx)|
-|García|Fernández|José Manuel|9449976N|UO231490|[xxx](https://github.com/xxx)|
+|Alcalá|Pérez|Joel|71726901K|UO226321|[alcalaperez](https://github.com/alcalaperez)|
+|Fernandez|Moran|Raul|71668734K|UO180365|[uo180365](https://github.com/uo180365)|
+|García|García|Daniel|71737498S|UO231763|[dani-garcia](https://github.com/dani-garcia)|
+|Llana|Pérez|Sergio|32891035T|UO229817|[sergiollana](https://github.com/sergiollana)|
+|López|Soto|Jairo|71775486F|UO218230|[JairoLopez](https://github.com/JairoLopez)|
+|Tudela|Cueto|Cecilia|53509210D|UO229678|[cecitudela](https://github.com/cecitudela)|
+|Navia|Santos|Cristian Javier|32892096A|UO229778|[cristian3](https://github.com/cristian3)|
+|García|Fernández|José Manuel|9449976N|UO231490|[josemanuelgarcia](https://github.com/josemanuelgarcia)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

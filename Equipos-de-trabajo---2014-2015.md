@@ -149,14 +149,14 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 
 | Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Alperi|Meana|Carlos|53557218Q|UO240679|[xxx](https://github.com/xxx)|
 |Fernández|Fuentes|Miguel|53776945R|UO223936|[xxx](https://github.com/xxx)|
-|Marqués|Rivera|Santiago|53520795W|UO225086|[xxx](https://github.com/xxx)|
-|Montes|Rubio|Cristina|71776004L|UO226259|[xxx](https://github.com/xxx)|
+|Marqués|Rivera|Santiago|53520795W|UO225086|[zzpetaz](https://github.com/zzpetaz)|
+|Montes|Rubio|Cristina|71776004L|UO226259|[crismonru](https://github.com/crismonru)|
 |Rodriguez|Bobes|Angel|71680843D|UO214459|[xxx](https://github.com/xxx)|
 |Romero|Martín|Pablo Manuel|53554023H|UO221220|[xxx](https://github.com/xxx)|
-|Sanchez|Diaz|Lucia|71900054F|UO205169|[xxx](https://github.com/xxx)|
-|Sierra|Miranda|Jorge|53677420C|UO226566|[xxx](https://github.com/xxx)|
+|Sanchez|Diaz|Lucia|71900054F|UO205169|[luciasd](https://github.com/luciasd)|
+|Sierra|Miranda|Jorge|53677420C|UO226566|[jorgesm](https://github.com/jorgesm)|
+|Sariego|Fernández|David|71659513T|UO223935|[xxx](https://github.com/xxx)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
@@ -176,8 +176,8 @@ Miércoles, 12-14h
 |Negri|-|Natalia|X4171219P|UO224445|[xxx](https://github.com/xxx)|
 |Rodríguez|Pérez|Sergio|71665958M|UO219496|[xxx](https://github.com/xxx)|
 |Sampedro|Gimeno|Andres|9414839L|UO15601|[xxx](https://github.com/xxx)|
-|Sariego|Fernández|David|71659513T|UO223935|[xxx](https://github.com/xxx)|
 |Suárez|Alonso|Ángela|53520184N|UO224348|[xxx](https://github.com/xxx)|
+|Alperi|Meana|Carlos|53557218Q|UO240679|[xxx](https://github.com/xxx)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

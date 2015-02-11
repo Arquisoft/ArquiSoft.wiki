@@ -151,7 +151,7 @@ Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2
 |-----------|------------------|------------------------|-------|--------|----------------|
 |Fernández|Fuentes|Miguel|53776945R|UO223936|[xxx](https://github.com/xxx)|
 |Marqués|Rivera|Santiago|53520795W|UO225086|[zzpetaz](https://github.com/zzpetaz)|
-|Montes|Rubio|Cristina|71776004L|UO226259|[crismonru](https://github.com/crismonru)|
+|Montes|Rubio|Cristina|71776004L|UO226259|[crismonrub](https://github.com/crismonrub)|
 |Rodriguez|Bobes|Angel|71680843D|UO214459|[xxx](https://github.com/xxx)|
 |Romero|Martín|Pablo Manuel|53554023H|UO221220|[xxx](https://github.com/xxx)|
 |Sanchez|Diaz|Lucia|71900054F|UO205169|[luciasd](https://github.com/luciasd)|

@@ -105,7 +105,7 @@ Miércoles, 9-11h
 
 | Apellido1 | Apellido2        | Nombre                 | DNI| Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Abdel-Fattah|Martínez|Marcos|71682197Y|UO230956|[xxx](https://github.com/xxx)|
+|Abdel-Fattah|Martínez|Marcos|71682197Y|UO230956|[marcosafm](https://github.com/marcosafm)|
 |Bravo|Mediavilla|Pablo|71731929N|UO223531|[pablobravo](https://github.com/pablobravo)|
 |Gómez|Fanjul|Pelayo|53510463C|UO221205|[pelayiiin](https://github.com/pelayiiin)|
 |Iglesias|García|Javier|32892311B|UO232562|[uo232562](https://github.com/uo232562)|

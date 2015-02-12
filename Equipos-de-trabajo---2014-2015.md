@@ -241,6 +241,7 @@ Jueves, 12-14h
 |Prada|Gil|Adrián|71777037V|UO231183|[pradastur](https://github.com/pradastur)|
 |Pascual|Tomás|Mario Germánico|71683593E|UO229819|[Mario-german](https://github.com/Mario-german)|
 |Longo|Pérez|Ainhoa|72155623T|UO230409|[AinhoaLonPe](https://github.com/AinhoaLonPe)|
+|Sandsten||Erik||UO249281|[erik12](https://github.com/erik12)|
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 

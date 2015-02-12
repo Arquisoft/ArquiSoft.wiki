@@ -236,12 +236,11 @@ Jueves, 12-14h
 
 | Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Areces|González|Ana|71683767N|UO231766|[xxx](https://github.com/xxx)|
-|González|Gómez|Daniel|71901685M|UO231113|[xxx](https://github.com/xxx)|
-|Herrero|Uría|Edgar|9449829A|UO229566|[xxx](https://github.com/xxx)|
-|Palanco|Lorenzo|Álvaro|71743274H|UO232179|[xxx](https://github.com/xxx)|
-|Prada|Gil|Adrián|71777037V|UO231183|[xxx](https://github.com/xxx)|
-
+|González|Gómez|Daniel|71901685M|UO231113|[Daniel-Gonzalez](https://github.com/Daniel-Gonzalez)|
+|Herrero|Uría|Edgar|9449829A|UO229566|[edgarherrero](https://github.com/edgarherrero)|
+|Prada|Gil|Adrián|71777037V|UO231183|[pradastur](https://github.com/pradastur)|
+|Pascual|Tomás|Mario Germánico|71683593E|UO229819|[Mario-german](https://github.com/Mario-german)|
+|Longo|Pérez|Ainhoa|72155623T|UO230409|[AinhoaLonPe](https://github.com/AinhoaLonPe)|
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
@@ -255,12 +254,12 @@ Jueves, 12-14h
 
 | Apellido1 | Apellido2        | Nombre                 | DNI   | Id     | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Arrojo|López|Raquel|71908364Z|UO230623|[xxx](https://github.com/xxx)|
-|González|González|María|53648962J|UO230110|[xxx](https://github.com/xxx)|
-|Longo|Pérez|Ainhoa|72155623T|UO230409|[xxx](https://github.com/xxx)|
-|Pascual|Tomás|Mario Germánico|71683593E|UO229819|[xxx](https://github.com/xxx)|
-|Sánchez|Valdés|Iván|53676985E|UO230364|[xxx](https://github.com/xxx)|
-|Casado|Corona|David|71672318V|UO232204|[xxx](https://github.com/xxx)|
+|Palanco|Lorenzo|Álvaro|71743274H|UO232179|[alvaropalanco](https://github.com/alvaropalanco)|
+|Areces|González|Ana|71683767N|UO231766|[anareces](https://github.com/anareces)|
+|Arrojo|López|Raquel|71908364Z|UO230623|[raquelarrojo](https://github.com/raquelarrojo)|
+|González|González|María|53648962J|UO230110|[meri294](https://github.com/meri294)|
+|Sánchez|Valdés|Iván|53676985E|UO230364|[uo230364](https://github.com/uo230364)|
+|Casado|Corona|David|71672318V|UO232204|[dcasado](https://github.com/dcasado)|
 
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)

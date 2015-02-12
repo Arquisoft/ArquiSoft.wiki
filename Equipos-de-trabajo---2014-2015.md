@@ -44,7 +44,7 @@ Jueves, 9-11h
 
 | Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Berjano|Salinas|Sergio|71726644V|UO212948|[xxx](https://github.com/xxx)|
+|Berjano|Salinas|Sergio|71726644V|UO212948|[SergioBerjano](https://github.com/SergioBerjano)|
 |Blanco|González|Ana Isabel|32892607P|UO227799|[anablancog](https://github.com/anablancog)|
 |Caveda|Cano|Borja|71896006F|UO227648|[borjacavedacano](https://github.com/borjacavedacano)|
 |Diez|Gutiérrez|Benigno|71734673L|UO227982|[xxx](https://github.com/xxx)|

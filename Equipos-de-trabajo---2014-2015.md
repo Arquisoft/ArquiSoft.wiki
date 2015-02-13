@@ -65,15 +65,15 @@ Viernes, 9-11h
 
 | Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Alves|De Araujo|Ruan Henrique|71809971S|UO246819|[xxx](https://github.com/xxx)|
-|Baragaño|González|Samanta|53783962A|UO231533|[xxx](https://github.com/xxx)|
-|Fraile|Muñiz|Ivana|71681287Q|UO216746|[xxx](https://github.com/xxx)|
-|García|Álvarez|Ángela|71665885R|UO217608|[xxx](https://github.com/xxx)|
-|González|Fernández|Cristian|71730037Y|UO231602|[xxx](https://github.com/xxx)|
-|Montero|Hernandez|Jose Antonio|53557999S|UO179746|[xxx](https://github.com/xxx)|
-|Piris|García|María|9448422E|UO230886|[xxx](https://github.com/xxx)|
-|Sánchez|Illisaca|Jhonny Cristian|71734068N|UO225242|[xxx](https://github.com/xxx)|
-|Velázquez|Vico|Álvaro|71728761H|UO232635|[xxx](https://github.com/xxx)|
+|Alves|De Araujo|Ruan Henrique|71809971S|UO246819|[ruamlex](https://github.com/ruamlex)|
+|Baragaño|González|Samanta|53783962A|UO231533|[samantab](https://github.com/samantab)|
+|Fraile|Muñiz|Ivana|71681287Q|UO216746|[ivifm](https://github.com/ivifm)|
+|García|Álvarez|Ángela|71665885R|UO217608|[angelagalvarez](https://github.com/angelagalvarez)|
+|González|Fernández|Cristian|71730037Y|UO231602|[cristiangonzalezfernandez](https://github.com/cristiangonzalezfernandez)|
+|Montero|Hernandez|Jose Antonio|53557999S|UO179746|[joanmontero](https://github.com/joanmontero)|
+|Piris|García|María|9448422E|UO230886|[mariapiris](https://github.com/mariapiris)|
+|Sánchez|Illisaca|Jhonny Cristian|71734068N|UO225242|[jhonnysanchezillisaca](https://github.com/jhonnysanchezillisaca)|
+|Velázquez|Vico|Álvaro|71728761H|UO232635|[alvarovv](https://github.com/alvarovv)|
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 
@@ -86,13 +86,14 @@ Viernes, 9-11h
 
 | Apellido1 | Apellido2        | Nombre                 | DNI | Id | Usuario Github |
 |-----------|------------------|------------------------|-------|--------|----------------|
-|Arenal|Pereira|Adrián|53508175D|UO231544|[xxx](https://github.com/xxx)|
-|Cabañeros|Blanco|José Antonio|71474017E|UO234549|[xxx](https://github.com/xxx)|
-|Díaz|García|Jaime|71904178Z|UO230132|[xxx](https://github.com/xxx)|
-|García|García|Marcos|71897849X|UO233064|[xxx](https://github.com/xxx)|
+|Arenal|Pereira|Adrián|53508175D|UO231544|[arenal94](https://github.com/arenal94)|
+|Cabañeros|Blanco|José Antonio|71474017E|UO234549|[joseacabaneros](https://github.com/joseacabaneros)|
+|Díaz|García|Jaime|71904178Z|UO230132|[jaimediazgarcia](https://github.com/jaimediazgarcia)|
+|García|García|Marcos|71897849X|UO233064|[marcosgarciagarcia202](https://github.com/marcosgarciagarcia202)|
 |Modroño|Alvarez|Ivan|71657082F|UO174348|[xxx](https://github.com/xxx)|
-|Ordóñez|González|Carlos|53520672V|UO231477|[xxx](https://github.com/xxx)|
-|Valdés|Cuervo|Amable José|71678063N|UO232486|[xxx](https://github.com/xxx)|
+|Ordóñez|González|Carlos|53520672V|UO231477|[carlosord](https://github.com/carlosord)|
+|Valdés|Cuervo|Amable José|71678063N|UO232486|[amablej](https://github.com/amablej)|
+|Castañón|Muñiz|Borja|71731362C|UO226860|[borjacm](https://github.com/borjacm)|
 
 Ir a [Inicio](https://github.com/Arquisoft/ArquiSoft/wiki/Equipos-de-trabajo---2014-2015#equipos-de-trabajo---curso-2014-15)
 

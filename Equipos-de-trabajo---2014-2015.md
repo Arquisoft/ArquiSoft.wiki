@@ -47,7 +47,7 @@ Jueves, 9-11h
 |Berjano|Salinas|Sergio|71726644V|UO212948|[SergioBerjano](https://github.com/SergioBerjano)|
 |Blanco|González|Ana Isabel|32892607P|UO227799|[anablancog](https://github.com/anablancog)|
 |Caveda|Cano|Borja|71896006F|UO227648|[borjacavedacano](https://github.com/borjacavedacano)|
-|Diez|Gutiérrez|Benigno|71734673L|UO227982|[xxx](https://github.com/xxx)|
+|Diez|Gutiérrez|Benigno|71734673L|UO227982|[bdiez](https://github.com/bdiez)|
 |Fernández|Cabello|Samuel|71732508Q|UO224927|[samuelfdezc](https://github.com/samuelfdezc)|
 |García|Bueno|Adrián|71680870J|UO232346|[AdrianBueno](https://github.com/AdrianBueno)|
 |Hernández|Martínez|María|71725586V|UO229803|[mariahernantinez](https://github.com/mariahernantinez)|
